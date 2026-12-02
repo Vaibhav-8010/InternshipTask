@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Student Registration</h1>
+        <p>Enter your details in the form below</p>
+    </header>
+
+    <nav class="navigation" aria-label="Main navigation">
+        <a href="index.html">Profile</a>
+        <a href="registration.html">Registration Form</a>
+        <a href="students.html">Student Records</a>
+    </nav>
+
+    <main class="container">
+        <section class="card form-card">
+            <h2>Registration Form</h2>
+            <form action="#" method="get">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="fullName"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@email.com" required>
+
+                <label for="phone">Mobile Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter mobile number"
+                       pattern="[0-9]{10}" title="Enter a 10-digit mobile number"
+                       required>
+
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dateOfBirth" required>
+
+                <label for="course">Select Course</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Select a course --</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Mechanical">Mechanical</option>
+                    <option value="Civil">Civil</option>
+                </select>
+
+                <fieldset>
+                    <legend>Gender</legend>
+                    <label class="inline-label">
+                        <input type="radio" name="gender" value="Male" required> Male
+                    </label>
+                    <label class="inline-label">
+                        <input type="radio" name="gender" value="Female"> Female
+                    </label>
+                    <label class="inline-label">
+                        <input type="radio" name="gender" value="Other"> Other
+                    </label>
+                </fieldset>
+
+                <label for="address">Address</label>
+                <textarea id="address" name="address" rows="4"
+                          placeholder="Enter your address" required></textarea>
+
+                <label class="inline-label">
+                    <input type="checkbox" name="terms" required>
+                    I confirm that the information provided is correct.
+                </label>
+
+                <div class="button-row">
+                    <button type="submit">Submit</button>
+                    <button type="reset" class="secondary-button">Reset</button>
+                </div>
+            </form>
+            <p class="note">
+                This is an HTML practice form. It demonstrates form elements
+                and browser-side validation; it does not save data to a server.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Day 6 – HTML Fundamentals</p>
+    </footer>
+</body>
+</html>
