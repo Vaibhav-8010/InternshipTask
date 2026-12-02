@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Responsive student registration form with a live preview.">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="index.html">VS<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="mainNav">☰</button>
+        <nav class="nav-links" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#skills">Skills</a>
+            <a class="nav-cta active-cta" href="registration.html">Student Registration</a>
+        </nav>
+    </header>
+
+    <main class="form-page">
+        <div class="section-heading form-heading">
+            <p class="eyebrow">STUDENT PORTAL</p>
+            <h1>Student Registration</h1>
+            <p>Fill in your details. The preview updates as you type.</p>
+        </div>
+
+        <div class="registration-layout">
+            <section class="form-panel">
+                <form id="studentForm">
+                    <div class="form-grid">
+                        <div class="field full-width">
+                            <label for="fullName">Full Name <span>*</span></label>
+                            <input type="text" id="fullName" name="fullName"
+                                   placeholder="e.g. Amit Patil" minlength="2" maxlength="60" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email Address <span>*</span></label>
+                            <input type="email" id="email" name="email"
+                                   placeholder="name@example.com" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="phone">Mobile Number <span>*</span></label>
+                            <input type="tel" id="phone" name="phone"
+                                   placeholder="10-digit number" pattern="[0-9]{10}"
+                                   title="Enter exactly 10 digits" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="dob">Date of Birth <span>*</span></label>
+                            <input type="date" id="dob" name="dob" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="course">Select Course <span>*</span></label>
+                            <select id="course" name="course" required>
+                                <option value="">Choose your course</option>
+                                <option>Computer Science</option>
+                                <option>Information Technology</option>
+                                <option>Mechanical Engineering</option>
+                                <option>Civil Engineering</option>
+                                <option>Electronics</option>
+                            </select>
+                        </div>
+
+                        <fieldset class="field full-width gender-field">
+                            <legend>Gender <span>*</span></legend>
+                            <label class="radio-option"><input type="radio" name="gender" value="Male" required> Male</label>
+                            <label class="radio-option"><input type="radio" name="gender" value="Female"> Female</label>
+                            <label class="radio-option"><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label>
+                        </fieldset>
+
+                        <div class="field full-width">
+                            <label for="address">Address</label>
+                            <textarea id="address" name="address" rows="3"
+                                      placeholder="Enter your address (optional)" maxlength="200"></textarea>
+                        </div>
+                    </div>
+
+                    <label class="terms-option">
+                        <input type="checkbox" id="terms" required>
+                        <span>I confirm that the details provided are correct.</span>
+                    </label>
+
+                    <div class="form-actions">
+                        <button class="button button-primary" type="submit">Submit Registration</button>
+                        <button class="button button-light" type="reset">Clear Form</button>
+                    </div>
+                    <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <aside class="preview-panel">
+                <p class="eyebrow">LIVE PREVIEW</p>
+                <h2>Registration Summary</h2>
+                <p class="preview-intro">Your information will appear here while you fill out the form.</p>
+                <div class="preview-avatar" id="previewInitials">ST</div>
+                <h3 id="previewName">Student Name</h3>
+                <div class="preview-details">
+                    <p><span>Email</span><strong id="previewEmail">Not entered</strong></p>
+                    <p><span>Mobile</span><strong id="previewPhone">Not entered</strong></p>
+                    <p><span>Course</span><strong id="previewCourse">Not selected</strong></p>
+                    <p><span>Gender</span><strong id="previewGender">Not selected</strong></p>
+                </div>
+                <p class="preview-note">This is only a browser preview. The form does not send or save data to a server.</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Student Registration Practice · Day 7 CSS Fundamentals</p>
+        <a href="index.html">Back to Profile →</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal profile webpage for a Java Full Stack Development student.">
+    <title>Vaibhav Satale | Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="index.html">VS<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="mainNav">☰</button>
+        <nav class="nav-links" id="mainNav">
+            <a class="active" href="index.html">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="registration.html" class="nav-cta">Student Registration</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">COMPUTER SCIENCE STUDENT</p>
+                <h1>Hello, I'm <span>Vaibhav Satale</span></h1>
+                <p class="hero-text">
+                    I am learning Java Full Stack Development and building my
+                    understanding of programming, web technologies and databases.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#skills">Explore My Skills</a>
+                    <a class="button button-outline" href="registration.html">Open Registration Form</a>
+                </div>
+            </div>
+            <aside class="hero-card">
+                <div class="avatar" aria-hidden="true">VS</div>
+                <h2>Vaibhav Satale</h2>
+                <p>Java Full Stack Development Learner</p>
+                <span class="status"><span></span> Currently learning</span>
+            </aside>
+        </section>
+
+        <section class="content-section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>My Learning Journey</h2>
+            </div>
+            <div class="info-grid">
+                <article class="info-card">
+                    <span class="card-number">01</span>
+                    <h3>Education</h3>
+                    <p>B.E. Computer Science, Third Year</p>
+                    <p>Diploma in Information Technology</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-number">02</span>
+                    <h3>Current Focus</h3>
+                    <p>Core Java, OOP, HTML, CSS and frontend fundamentals.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-number">03</span>
+                    <h3>My Goal</h3>
+                    <p>Learn to develop useful web applications from frontend to backend.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section skills-section" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'M PRACTISING</p>
+                <h2>Technical Skills</h2>
+            </div>
+            <div class="skill-list">
+                <span>Java</span><span>HTML5</span><span>CSS3</span>
+                <span>JavaScript</span><span>MySQL</span><span>Git &amp; GitHub</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Vaibhav Satale · Personal Profile</p>
+        <a href="registration.html">Go to Student Registration →</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
