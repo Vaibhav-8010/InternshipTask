@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 9 | Advanced JavaScript</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="container nav"><a class="brand" href="#">JS Student Dashboard</a><span>DAY 9 • ADVANCED JAVASCRIPT</span></div></header>
+<main class="container">
+<section class="hero"><div><p class="eyebrow">JAVA FULL STACK INTERNSHIP</p><h1>Student Dashboard</h1><p>Practise DOM manipulation, events, ES6 features, array methods and asynchronous JavaScript in one interactive webpage.</p></div><div class="badgebox">JavaScript<br><b>Practice</b></div></section>
+<section class="stats"><article><span>Total Students</span><strong id="totalCount">0</strong></article><article><span>Passed</span><strong id="passedCount">0</strong></article><article><span>Average Marks</span><strong id="averageMarks">0</strong></article></section>
+<section class="panel"><p class="eyebrow">DOM + EVENT HANDLING</p><h2>Add a Student</h2>
+<form id="studentForm" class="form">
+<label>Student name<input id="studentName" required minlength="2" placeholder="Enter student name"></label>
+<label>Course<select id="studentCourse" required><option value="">Select course</option><option>Java Full Stack</option><option>Python</option><option>Web Development</option><option>Data Science</option></select></label>
+<label>Marks (0–100)<input id="studentMarks" type="number" min="0" max="100" required placeholder="e.g. 78"></label>
+<button class="primary" type="submit">Add Student</button></form><p id="formMessage" class="message" role="status"></p></section>
+<section class="panel"><div class="heading"><div><p class="eyebrow">ARRAY FILTER + SEARCH</p><h2>Student Records</h2></div><button id="sortButton" class="secondary" type="button">Sort by Name ↑</button></div>
+<div class="toolbar"><input id="searchInput" type="search" placeholder="Search by student name"><select id="filterCourse"><option value="all">All courses</option><option>Java Full Stack</option><option>Python</option><option>Web Development</option><option>Data Science</option></select><select id="filterResult"><option value="all">All results</option><option value="passed">Passed (40+)</option><option value="needs">Needs improvement (&lt;40)</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>Name</th><th>Course</th><th>Marks</th><th>Result</th><th>Action</th></tr></thead><tbody id="studentTableBody"></tbody></table></div><p id="emptyMessage" class="muted" hidden>No matching students found.</p></section>
+<section class="panel"><div class="heading"><div><p class="eyebrow">PROMISE + ASYNC/AWAIT + FETCH API</p><h2>Load Sample API Data</h2></div><button id="loadApiButton" class="primary" type="button">Fetch Sample Posts</button></div>
+<p class="muted">Sends a GET request to a public demo API. Internet access is required.</p><p id="apiStatus" class="message" role="status">No API request made yet.</p><div id="apiResults" class="api-results"></div></section>
+<footer>Day 9 – Advanced JavaScript Practice | HTML, CSS and Vanilla JavaScript</footer>
+</main><script src="script.js"></script></body></html>
