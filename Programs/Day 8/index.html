@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 8 - JavaScript Practice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>JavaScript Fundamentals</h1><p>Day 8 Practice Programs</p></header>
+<main>
+<section class="card">
+<h2>1. Conditional Statements</h2><p>Check whether a number is positive, negative or zero.</p>
+<div class="controls"><input type="number" id="numberInput" placeholder="Enter a number"><button onclick="checkNumber()">Check</button></div>
+<p class="result" id="numberResult">Result will appear here.</p>
+</section>
+<section class="card">
+<h2>2. Functions and Operators</h2><p>Perform a basic calculation.</p>
+<div class="controls"><input type="number" id="firstNumber" placeholder="First number">
+<select id="operation"><option value="+">Addition (+)</option><option value="-">Subtraction (-)</option><option value="*">Multiplication (*)</option><option value="/">Division (/)</option></select>
+<input type="number" id="secondNumber" placeholder="Second number"><button onclick="calculate()">Calculate</button></div>
+<p class="result" id="calculationResult">Answer will appear here.</p>
+</section>
+<section class="card">
+<h2>3. Loops</h2><p>Display numbers from 1 to the entered limit.</p>
+<div class="controls"><input type="number" id="loopLimit" min="1" max="50" placeholder="Enter limit (1-50)"><button onclick="showNumbers()">Show Numbers</button></div>
+<p class="result" id="loopResult">Loop output will appear here.</p>
+</section>
+<section class="card">
+<h2>4. Array Operations</h2><p>Add a name to an array and sort the names.</p>
+<div class="controls"><input type="text" id="newName" placeholder="Enter a name"><button onclick="addName()">Add Name</button><button class="secondary" onclick="sortNames()">Sort</button></div>
+<p class="result" id="arrayResult"></p>
+</section>
+<section class="card">
+<h2>5. Objects</h2><p>Access properties from a student object.</p>
+<button onclick="showStudent()">Show Student Details</button>
+<p class="result" id="objectResult">Student details will appear here.</p>
+</section>
+</main>
+<footer><p>Day 8 – JavaScript Fundamentals | Practice Application</p></footer>
+<script src="script.js"></script>
+</body></html>
